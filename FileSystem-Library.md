@@ -32,7 +32,7 @@ filesystem.getType(_string_ path): _string_ type of element in path (file for fi
 ## Extended functions
 Only available in stock Lua boot
 
-filesystem.readFile(_string_ path, __boolean_ binary)
+filesystem.readFile(_string_ path, _boolean_ binary)
 
 filesystem.writeFile(_string_ path, _string_ content, _boolean_ binary)
 
