@@ -12,6 +12,12 @@ Mode:
 * wb: write binary
 * a: append
 * ab: append binary
+* r+: update (preserve)
+* r+b: update binary (preserve)
+* w+: update (erase)
+* w+b: update binary (erase)
+* a+: append update (preserve)
+* a+b: append update binary (preserve)
 
 filesystem.makeDir(_string_ path)
 
@@ -31,3 +37,21 @@ filesystem.readFile(_string_ path, __boolean_ binary)
 filesystem.writeFile(_string_ path, _string_ content, _boolean_ binary)
 
 filesystem.appendFile(_string_ path, _string_ content, _boolean_ binary)
+
+## File handles
+
+_See [Lua 5.4 Reference Manual](https://www.lua.org/manual/5.4/manual.html#6.8) for more information_
+
+file:close()
+
+file:flush()
+
+file:lines(_string_ | _number_ format = `"l"`): function
+
+file:read(_string_ | _number_ format = `"l"`): string | number
+
+file:seek(_string_ whence = `"cur"`, _number_ offset = `0`): number
+
+file:setvbuf(_string_ mode, _number?_ size)
+
+file:write(…): file
